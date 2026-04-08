@@ -1,0 +1,19 @@
+(clearcase
+  (standards-version 1.0
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority low
+   category CATEGORY
+   dump nil
+   description "New Clearcase Version Control for XEmacs (UNIX, Windows)."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (clearcase)
+   requires (REQUIRES)
+   type regular
+))
